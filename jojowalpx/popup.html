@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoJo Cyberpunk Theme Engine</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <!-- Header -->
+        <div class="popup-header">
+            <div class="header-icon">🌌</div>
+            <h1>JoJo Cyberpunk</h1>
+            <p class="subtitle">Theme Engine v1.1</p>
+        </div>
+
+        <!-- Main Toggle -->
+        <div class="control-section toggle-section">
+            <label class="toggle-label">
+                <input type="checkbox" id="themeToggle" class="toggle-input">
+                <span class="toggle-slider"></span>
+                <span class="toggle-text">Theme Status</span>
+            </label>
+            <span id="statusText" class="status-indicator">Loading...</span>
+        </div>
+
+        <!-- Mode Selection -->
+        <div class="control-section mode-section">
+            <h3 class="section-title">Theme Mode</h3>
+            <div class="radio-group">
+                <label class="radio-option">
+                    <input type="radio" name="theme-mode" value="jojo">
+                    <span class="radio-label">
+                        <span class="radio-icon">🎨</span>
+                        JoJo Wallpaper
+                    </span>
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="theme-mode" value="cyberpunk">
+                    <span class="radio-label">
+                        <span class="radio-icon">🔮</span>
+                        Cyberpunk Neon
+                    </span>
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="theme-mode" value="combined">
+                    <span class="radio-label">
+                        <span class="radio-icon">✨</span>
+                        Combined Mode
+                    </span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Opacity Control -->
+        <div class="control-section opacity-section">
+            <h3 class="section-title">Opacity</h3>
+            <div class="slider-container">
+                <input type="range" id="opacitySlider" min="0" max="100" value="85" class="slider">
+                <span id="opacityValue" class="slider-value">85%</span>
+            </div>
+        </div>
+
+        <!-- Feature Toggles -->
+        <div class="control-section features-section">
+            <h3 class="section-title">Features</h3>
+            <label class="feature-toggle">
+                <input type="checkbox" id="particlesToggle">
+                <span class="toggle-dot"></span>
+                <span class="feature-label">Particle Effects</span>
+            </label>
+            <label class="feature-toggle">
+                <input type="checkbox" id="borderGlowToggle">
+                <span class="toggle-dot"></span>
+                <span class="feature-label">RGB Border Glow</span>
+            </label>
+            <label class="feature-toggle">
+                <input type="checkbox" id="transitionToggle">
+                <span class="toggle-dot"></span>
+                <span class="feature-label">Smooth Transitions</span>
+            </label>
+        </div>
+
+        <!-- Custom Wallpaper -->
+        <div class="control-section custom-wallpaper-section">
+            <h3 class="section-title">Custom Wallpaper</h3>
+            <div class="wallpaper-input-group">
+                <input type="file" id="wallpaperUpload" accept="image/*" class="file-input">
+                <label for="wallpaperUpload" class="file-label">📁 Upload Image</label>
+            </div>
+            <p class="wallpaper-note" id="wallpaperNote">No custom image selected</p>
+            <p class="wallpaper-hint">Max 25MB • Supports JPG, PNG, GIF, WebP</p>
+        </div>
+
+        <!-- Wallpaper Display Mode -->
+        <div class="control-section wallpaper-mode-section">
+            <h3 class="section-title">Display Mode</h3>
+            <div class="radio-group">
+                <label class="radio-option">
+                    <input type="radio" name="wallpaper-mode" value="static">
+                    <span class="radio-label">
+                        <span class="radio-icon">🖼️</span>
+                        Static Image
+                    </span>
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="wallpaper-mode" value="transition">
+                    <span class="radio-label">
+                        <span class="radio-icon">✨</span>
+                        With Transition
+                    </span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Keyboard Shortcut Info -->
+        <div class="keyboard-shortcut">
+            <span class="shortcut-icon">⌨️</span>
+            <span class="shortcut-text">Ctrl+Shift+T to toggle</span>
+        </div>
+
+        <!-- Footer -->
+        <div class="popup-footer">
+            <button id="resetButton" class="footer-button reset-button">🔄 Reset</button>
+            <button id="supportButton" class="footer-button support-button">❓ Help</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

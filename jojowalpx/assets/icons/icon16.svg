@@ -1,0 +1,12 @@
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .icon-neon { fill: none; stroke: #00ffff; stroke-width: 1.2; }
+      .icon-accent { fill: #ff00ff; }
+    </style>
+  </defs>
+  <!-- Cyberpunk aesthetic icon -->
+  <rect class="icon-neon" x="2" y="2" width="12" height="12" rx="2"/>
+  <circle class="icon-neon" cx="8" cy="8" r="5"/>
+  <polygon class="icon-accent" points="8,5 10.5,9 5.5,9"/>
+</svg>

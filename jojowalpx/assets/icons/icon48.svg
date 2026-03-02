@@ -1,0 +1,15 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .icon-bg { fill: #0a0e27; }
+      .icon-neon { fill: none; stroke: #00ffff; stroke-width: 2; }
+      .icon-accent { fill: #ff00ff; opacity: 0.8; }
+    </style>
+  </defs>
+  <rect class="icon-bg" width="48" height="48" rx="8"/>
+  <rect class="icon-neon" x="6" y="6" width="36" height="36" rx="4"/>
+  <circle class="icon-neon" cx="24" cy="24" r="12"/>
+  <polygon class="icon-accent" points="24,14 32,32 16,32"/>
+  <line class="icon-neon" x1="6" y1="24" x2="42" y2="24" stroke-width="2"/>
+  <line class="icon-neon" x1="24" y1="6" x2="24" y2="42" stroke-width="2"/>
+</svg>
